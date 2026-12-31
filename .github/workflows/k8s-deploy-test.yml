@@ -1,13 +1,6 @@
 name: "Test Selenium Grid 4 deployment on Minikube Cluster"
 
-on:
-  push:
-    branches:
-      - trunk
-  pull_request:
-    branches:
-      - trunk
-
+on: workflow_dispatch
 jobs:
   deploy:
     # Skip job based on the commit message, only works in push to branches for now
