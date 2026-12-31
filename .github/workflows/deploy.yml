@@ -1,10 +1,6 @@
 name: Deploys
 
-on:
-  push:
-    branches:
-      - trunk
-
+on: workflow_dispatch
 jobs:
   deploy:
     # Only continue if the commit message has '[deploy]' in it
